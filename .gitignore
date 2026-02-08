@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 __pycache__/
 *.py[cod]
@@ -18,3 +19,4 @@ ENV/
 # Project Files (可根据需要添加)
 # *.log
 # *.tmp
+
